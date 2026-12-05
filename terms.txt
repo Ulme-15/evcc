@@ -1,1 +1,5 @@
-
+Terms and condition for "ec´vcc" (private use)
+This application is used for a single private person, non- commercial purpose only. 
+It reads data from the users own personal vehicle. (battery level, charge status)
+to cntrol home charging.
+No share with third parties or advertising. Local processed only.
